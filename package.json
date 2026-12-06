@@ -1,0 +1,9 @@
+{
+  "name": "sea-loose-thread",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/logic.test.mjs && node tests/canvas.test.mjs",
+    "build": "node main.ts"
+  }
+}
